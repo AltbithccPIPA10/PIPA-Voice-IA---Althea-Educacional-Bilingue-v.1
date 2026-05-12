@@ -1,0 +1,6 @@
+{
+  "name": "Reading Buddy",
+  "description": "An AI-powered English reading proficiency evaluator for children. Analyzes audio recordings for pronunciation, omissions, and substitutions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
